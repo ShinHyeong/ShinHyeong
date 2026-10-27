@@ -19,10 +19,10 @@
 - 📊 Advanced Data Analytics Semi-Professional(ADsP) [KOREA Data Agency] (2021.09.24)
 
 ## Awards and Honors
-- 🥉 Naver PER BootCamp Personal Information Security Idea Contest - 3rd place [Naver] (2019.07.11)
 - 🥉 2025 AWS Hackathon (GWNU X KNU) - 3rd place [AWS] (2025.11.23)
   - 🧪 [MVP Version Repo ↗](https://github.com/ShinHyeong/FactCheckAi) (Initial Prototype)
   - 🚀 [Final Version Repo ↗](https://github.com/saa-hackathon-2025/factcheck) (Final Submission)
+- 🥉 Naver PER BootCamp Personal Information Security Idea Contest - 3rd place [Naver] (2019.07.11)
 
 ## Skills
 
